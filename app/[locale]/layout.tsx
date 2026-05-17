@@ -4,6 +4,7 @@ import { Providers } from "@/components/utility/providers"
 import TranslationsProvider from "@/components/utility/translations-provider"
 import initTranslations from "@/lib/i18n"
 import { Database } from "@/supabase/types"
+import { Analytics } from "@vercel/analytics/next"
 import { createServerClient } from "@supabase/ssr"
 import { Metadata, Viewport } from "next"
 import { Inter } from "next/font/google"
@@ -101,6 +102,7 @@ export default async function RootLayout({
             </div>
           </TranslationsProvider>
         </Providers>
+        <Analytics />
       </body>
     </html>
   )
